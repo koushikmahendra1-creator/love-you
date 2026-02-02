@@ -138,7 +138,7 @@
     </section>
     <div class="hint" id="hint">"No"🤏 little littlleee shame you have???😒</div>
     <section class="result" id="result">
-      <h2>YAY! 🎉😭 <br>LOVE YOU DA 😘</h2>
+      <h2>  YAY! 🎉😭 <br>LOVE YOU DA 😘</h2>
       <img class="fireworks" src="https://media.giphy.com/media/26ufdipQqU2lhNA4g/giphy.gif" alt="Fireworks"/>
     </section>
   </main>
